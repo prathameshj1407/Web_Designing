@@ -1,0 +1,354 @@
+
+<!doctype html>
+<html lang="en-NZ">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Contact Us | Travel NZ</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header class="site-header">
+
+        <div class="container header-inner">
+
+            <a class="brand" href="index.html">
+                <span class="brand-mark">T</span>
+                <span>Travel NZ</span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+                Menu
+            </button>
+
+            <nav class="primary-nav" id="primary-nav">
+
+                <ul class="nav-list">
+                    <li><a href="index.html" data-page="home">Home</a></li>
+                    <li><a href="tours.html" data-page="tours">Tours</a></li>
+                    <li><a href="about.html" data-page="about">About Us</a></li>
+                    <li><a href="contact.html" data-page="contact" class="active">Contact</a></li>
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- Main Section -->
+    <main>
+
+        <!-- Page Heading -->
+        <section class="page-heading">
+
+            <div class="container">
+
+                <p class="eyebrow">We are here to help</p>
+
+                <h1>Get in Touch</h1>
+
+                <p>Have a question about a tour or planning a trip? Send us a message and let us know how we can help.</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Contact Section -->
+        <section class="section section-soft">
+
+            <div class="container contact-grid">
+
+
+                <!-- Contact Information -->
+                <aside class="contact-panel">
+
+                    <h2>Contact information</h2>
+
+                    <p>
+                        Use the details below to contact Travel NZ.
+                        These are sample contact details for this student project.
+                    </p>
+
+
+                    <div class="contact-detail">
+
+                        <strong>Phone</strong>
+
+                        <a href="tel:+64000000000">+64 000000000</a>
+
+                    </div>
+
+
+                    <div class="contact-detail">
+
+                        <strong>Email</strong>
+
+                        <a href="mailto:helloworld@gmail.com">helloworld@gmail.com</a>
+
+                    </div>
+
+
+                    <div class="contact-detail">
+
+                        <strong>Location</strong>
+
+                        <span>Wellington, New Zealand</span>
+
+                    </div>
+
+
+                    <div class="contact-detail">
+
+                        <strong>Enquiries</strong>
+
+                        <span>Tell us which tour you are interested in and your preferred travel dates.</span>
+
+                    </div>
+
+                </aside>
+
+
+                <!-- Contact Form -->
+                <section class="contact-form">
+
+                    <h2>Send an enquiry</h2>
+
+                    <form id="contact-form" action="#" method="get">
+
+
+                        <!-- Full Name -->
+                        <div class="form-field">
+
+                            <label for="full-name">Full name *</label>
+
+                            <input
+                                type="text"
+                                id="full-name"
+                                name="name"
+                                placeholder="Your full name"
+                                required
+                                minlength="2"
+                            >
+
+                        </div>
+
+
+                        <!-- Email Address -->
+                        <div class="form-field">
+
+                            <label for="email">Email address *</label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="you@example.com"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- Tour Selection -->
+                        <div class="form-field">
+
+                            <label for="tour-interest">Tour of interest</label>
+
+                            <select id="tour-interest" name="tour">
+
+                                <option value="">Choose a tour (optional)</option>
+
+                                <option>Alpine Wonders</option>
+
+                                <option>Outdoor Adventure</option>
+
+                                <option>Lake Escape</option>
+
+                                <option>Scenic South</option>
+
+                                <option>Discover the Wild</option>
+
+                                <option>Coastal Retreat</option>
+
+                                <option>General enquiry</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- Message -->
+                        <div class="form-field">
+
+                            <label for="message">Your message *</label>
+
+                            <textarea
+                                id="message"
+                                name="message"
+                                placeholder="Tell us a little about your plans..."
+                                required
+                                minlength="10"
+                            ></textarea>
+
+                        </div>
+
+
+                        <!-- Submit Button -->
+                        <button class="btn" type="submit">
+                            Send Enquiry
+                        </button>
+
+
+                        <p class="form-note">
+                            * indicates required fields.
+                        </p>
+
+
+                        <!-- Form Feedback -->
+                        <p id="form-feedback" class="form-feedback"></p>
+
+                    </form>
+
+                </section>
+
+            </div>
+
+
+            <!-- Google Map Section -->
+            <div class="container map-wrap">
+
+                <iframe
+                    title="Map showing Wellington, New Zealand"
+                    src="https://maps.google.com/maps?q=Wellington%2C%20New%20Zealand&t=&z=11&ie=UTF8&iwloc=&output=embed"
+                    loading="lazy"
+                    allowfullscreen>
+                </iframe>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer Section -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+
+                <div>
+
+                    <h2>Travel NZ</h2>
+
+                    <p>Discover the landscapes, culture and unforgettable experiences of New Zealand.</p>
+
+                </div>
+
+
+                <div>
+
+                    <h3>Explore</h3>
+
+                    <div class="footer-links">
+
+                        <a href="index.html">Home</a>
+
+                        <a href="tours.html">Our Tours</a>
+
+                        <a href="about.html">About Travel NZ</a>
+
+                        <a href="contact.html">Contact Us</a>
+
+                    </div>
+
+                </div>
+
+
+                <div>
+
+                    <h3>Get in touch</h3>
+
+                    <p>Phone: <a href="tel:+64000000000">+64 000000000</a></p>
+
+                    <p>Email: <a href="mailto:helloworld@gmail.com">helloworld@gmail.com</a></p>
+
+                    <p>Thank you.</p>
+
+                </div>
+
+                <!-- Social Media Links -->
+
+                <div>
+
+                    <h3>Follow Us</h3>
+
+                    <p>
+                        Stay connected with Travel NZ
+                        and follow us on social media.
+                    </p>
+
+                    <div class="footer-links">
+
+                        <a href="https://www.facebook.com/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Facebook
+                        </a>
+
+                        <a href="https://www.instagram.com/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Instagram
+                        </a>
+
+                        <a href="https://www.youtube.com/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            YouTube
+                        </a>
+
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- Copyright -->
+            <div class="footer-bottom">
+
+                &copy; <span class="current-year">2026</span> Travel NZ. Student project website.
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" type="button">
+        Back to Top
+    </button>
+
+
+    <!-- JavaScript File -->
+    <script src="js/main.js" defer></script>
+
+</body>
+
+</html>
